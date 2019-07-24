@@ -50,12 +50,12 @@
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
 
-## Follows (playlist/friends)
+## Follows (playlist/user)
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
 | follow_id   | string    | not null, indexed, unique      |
-| person      | boolean   | not null                       |
+| user        | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
