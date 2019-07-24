@@ -8,9 +8,9 @@
 
 ## (4) Search (1 day)
 
-## (5) Continuous play during navigating(1 day)
+## (5) Continuous play during navigating site (1 day)
 
-## (6) Following playlist/users(1 day)
+## (6) Following playlist/users (1 day)
 
 ## (7) Production README (8/13/19)
 
