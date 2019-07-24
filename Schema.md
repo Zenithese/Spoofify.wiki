@@ -23,7 +23,7 @@
 | updated_at  | datetime  | not null                       |
 
 
-## playlist
+## Playlists
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
@@ -50,7 +50,7 @@
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
 
-## following playlist/friends
+## Follows (playlist/friends)
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
