@@ -29,6 +29,7 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
 | playlist    | string    | not null                       |
+| user_id     | integer   | not null, indexed, foreign key |
 | genre       | string    | not null                       |
 | live        | boolean   | not null                       |
 | album       | boolean   | not null                       |
@@ -48,3 +49,13 @@
 | type        | string    | not null                       |
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
+
+## following playlist/friends
+
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| follow_id   | string    | not null, indexed, unique      |
+| person      | boolean   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
