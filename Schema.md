@@ -19,17 +19,19 @@
 | id          | integer   | not null, indexed, primary key |
 | band        | string    | not null                       |
 | genre       | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 
-## Albums
+## playlist
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| album       | string    | not null                       |
-| band_id     | integer   | not null, foreign key          |
+| playlist    | string    | not null                       |
 | genre       | string    | not null                       |
 | live        | boolean   | not null                       |
+| album       | boolean   | not null                       |
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
 
@@ -41,7 +43,8 @@
 | id          | integer   | not null, indexed, primary key |
 | track       | string    | not null                       |
 | track_num   | integer   | not null                       |
-| album_id    | integer   | not null, foreign key          |
+| playlist_id | integer   | not null, indexed, foreign key |
+| band_id     | integer   | not null, indexed, foreign key |
 | type        | string    | not null                       |
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
