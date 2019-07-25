@@ -31,19 +31,18 @@
 | playlist    | string    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
 | genre       | string    | not null                       |
-| live        | boolean   | not null                       |
 | album       | boolean   | not null                       |
 | release     | datetime  | not null                       |
 | rerelease   | datetime  | not null                       |
 
 
-## Tracks
+## Songs
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| track       | string    | not null                       |
-| track_num   | integer   | not null                       |
+| song        | string    | not null                       |
+| song_num    | integer   | not null                       |
 | playlist_id | integer   | not null, indexed, foreign key |
 | band_id     | integer   | not null, indexed, foreign key |
 | type        | string    | not null                       |
