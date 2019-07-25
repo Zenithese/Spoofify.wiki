@@ -1,3 +1,4 @@
+<pre>
 {
   entities: {  
     playlist: {  
@@ -118,3 +119,4 @@
   },
   session: { current_user_id: 57892367890123415 }
 }
+<pre/>
