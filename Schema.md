@@ -1,4 +1,4 @@
-## Users
+## Profiles
 
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
