@@ -110,9 +110,6 @@
         username: "1110010010010101"
       }
     },
-  ui: {
-    loading: true/false
-  },
   errors: {
     login: ["Incorrect profile information"],
     sign-up: ["credentials do not meet requirements, please try again"],
