@@ -1,26 +1,26 @@
-{
-  entities: {
-    playlist: {
-      1: {
-        id: 1,
-        name: "rick-roll",
-        author_id: 273628936,
-        genre: "babel-core",
-        album: false
-        songs: {
-             345: {
-               id: 345,
-               title: "rick-roll",
-               ord: 1,
-               band_id: 7154,
-               type: "studio"
-             }
-             123: {
-               id: 123,
-               title: "rick-rolling",
-               ord: 1,
-               band_id: 7154,
-               type: "studio"
+{  
+  entities: {  
+    playlist: {  
+      1: {  
+        id: 1,  
+        name: "rick-roll",  
+        author_id: 273628936,  
+        genre: "babel-core",  
+        album: false,  
+        songs: {  
+             345: {  
+               id: 345,  
+               title: "rick-roll",  
+               ord: 1,  
+               band_id: 7154,  
+               type: "studio",  
+             }  
+             123: {  
+               id: 123,  
+               title: "rick-rolling",  
+               ord: 1,  
+               band_id: 7154,  
+               type: "studio"  
              }
              789: {
                id: 789
