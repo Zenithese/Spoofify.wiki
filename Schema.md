@@ -1,4 +1,4 @@
-## Profiles
+## Users
 
 | Column Name     | Data Type | Details                        |
 |-----------------|-----------|--------------------------------|
@@ -7,17 +7,16 @@
 | username        | string    | not null                       |
 | password_digest | string    | not null                       |
 | session_token   | string    | not null, indexed, unique      |
-| paid            | boolean   | not null                       |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
 
-## Bands
+## Artist
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| band        | string    | not null                       |
+| name        | string    | not null                       |
 | genre       | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -28,12 +27,10 @@
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| playlist    | string    | not null                       |
+| title/name  | string    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
-| genre       | string    | not null                       |
-| album       | boolean   | not null                       |
-| release     | datetime  | not null                       |
-| rerelease   | datetime  | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 
 ## Songs
@@ -42,19 +39,18 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
 | song        | string    | not null                       |
-| song_num    | integer   | not null                       |
-| playlist_id | integer   | not null, indexed, foreign key |
+| ord         | integer   | not null                       |
 | band_id     | integer   | not null, indexed, foreign key |
 | type        | string    | not null                       |
-| release     | datetime  | not null                       |
-| rerelease   | datetime  | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 ## Follows (playlist/user)
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| follow_id   | string    | not null, indexed, unique      |
+| user_id     | string    | not null, indexed, unique      |
 | user        | boolean   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
