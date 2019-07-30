@@ -10,24 +10,12 @@
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-
-## Artist
-
-| Column Name | Data Type | Details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, indexed, primary key |
-| name        | string    | not null                       |
-| genre       | string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
-
-
 ## Playlists
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| title/name  | string    | not null                       |
+| title       | string    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -38,28 +26,29 @@
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, indexed, primary key |
-| song        | string    | not null                       |
-| ord         | integer   | not null                       |
-| band_id     | integer   | not null, indexed, foreign key |
-| type        | string    | not null                       |
+| title       | string    | not null                       |
+| artist_name | string    | not null, indexed, foreign key |
+| kind        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Joins (songs & playlists)
+## Playlist_songs
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary_key          |
 | song_id     | integer   | not null, indexed              |
 | playlist_id | integer   | not null, indexed              |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 
-## Follows (playlist/user)
+## Follows
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| followable_id  | integer  | not null, indexed, polymorphic |
-| followable_type  | string  | not null                      |
+| id          | integer   | not null, primary_key          |
+| playlist_id | integer   | not null, indexed              |
+| user_id     | integer   | not null, indexed              |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
