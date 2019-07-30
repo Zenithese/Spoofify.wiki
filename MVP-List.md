@@ -7,6 +7,8 @@
 * Users can use a demo login
 * Feature are limited without logging in
 ## (3) playlist & songs (2 days)
+* Create songs index page, for users to view
+* Users can play songs
 * Users can create/edit playlist
 * Users can add songs to playlist
 ## (4) Search (1 day)
