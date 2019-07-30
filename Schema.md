@@ -45,6 +45,16 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+## Joins (songs & playlists)
+
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| song_id     | integer   | not null, indexed              |
+| playlist_id | integer   | not null, indexed              |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
 ## Follows (playlist/user)
 
 | Column Name | Data Type | Details                        |
