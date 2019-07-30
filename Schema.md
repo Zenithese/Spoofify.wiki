@@ -59,9 +59,7 @@
 
 | Column Name | Data Type | Details                        |
 |-------------|-----------|--------------------------------|
-| id          | integer   | not null, indexed, primary key |
-| user_id     | string    | not null, indexed, unique      |
-| user        | boolean   | not null                       |
+| followable_id  | integer  | not null, indexed, polymorphic |
+| followable_type  | string  | not null                      |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
-| followable  | polymorphic  | not null, indexed                       |
