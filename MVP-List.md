@@ -1,6 +1,9 @@
 # MVP
 
 ## (1) Hosting on Heroku (7/30/19)
+* Users can sign up, sugn in, log out
+* Users can use a demo login
+* Feature are limited without logging in
 
 ## (2) Auth, sign-up, sign-in, demo-login (2 days)
 
